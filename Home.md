@@ -14,5 +14,5 @@
 
 # Contributors
 
-Eduard Budacu
-Koding Techology
+* Eduard Budacu
+* Koding Techology
