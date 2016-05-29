@@ -6,6 +6,6 @@ Fast forward to 2016, I was having lunch with Ovidiu, CTO at NOD and Silviu Chir
 
 This lead me to digging deeper into the problem so I've noticed that most of the e-commerce platforms are based on an SQL Data Model, are built as a monolithic application, and are not designed API first. 
 
-So this is the challenge. How to build a product catalog based on today's need of commerce: omnichanel, multidevice, big data and cloud technology.
+So this is the challenge. How to build a product catalog based on today's need of commerce: omnichanel, multidevice, big data and cloud technology?
 
 
