@@ -5,3 +5,5 @@ http://devdocs.magento.com/swagger/index.html
 https://www.semantics3.com/products/pull
 
 https://www.factual.com/data/t/products-cpg-nutrition/schema
+
+http://docs.sylius.org/en/latest/api/products.html
